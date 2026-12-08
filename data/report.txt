@@ -1,9 +1,9 @@
 ========================================================
- Paper account: start GBP100.00  now GBP101.09
- Profit/loss:   GBP+1.09  (+1.09%)
+ Paper account: start GBP100.00  now GBP101.01
+ Profit/loss:   GBP+1.01  (+1.01%)
  Cash GBP65.85 | open positions: SHEL.L
  Closed trades: 1  wins: 1  realised GBP+1.30
  Costs paid:    stamp duty + FX fees GBP0.18 + spread ~GBP0.11
- Benchmark (ISF.L buy-and-hold): +5.13%
- Since: 2026-11-24T17:27   snapshots: 16
+ Benchmark (ISF.L buy-and-hold): +4.91%
+ Since: 2026-11-24T17:27   snapshots: 17
 ========================================================
