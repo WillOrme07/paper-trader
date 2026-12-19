@@ -9,34 +9,6 @@
   }
  },
  "seen": [
-  "5138a1ee83b10231",
-  "8a1cd61683e12d41",
-  "1852d914d5624767",
-  "825a4607166901f3",
-  "2a36e902321a7ed2",
-  "ff1070704fa0e351",
-  "c935c1fc6d4d8ced",
-  "2d130d645b76772e",
-  "e0f8ff6ab725f8d8",
-  "056ff89e6f186551",
-  "2cca7fa98eaa6043",
-  "cd4191af28e8eeef",
-  "1d39f425703c2c0d",
-  "ded96d82d69abaac",
-  "bf3018f7302bf87e",
-  "5f16215301fb480b",
-  "fbeaf8c10db60ac3",
-  "1c2b2264fa9c90eb",
-  "24363c94924d3086",
-  "59fbd1534f0de1ab",
-  "13a2767e837caf5f",
-  "252aff4af56c63d9",
-  "71c5349b961de66e",
-  "321652b890d26ef6",
-  "ba074b28e2300d42",
-  "b8c960844155e29f",
-  "c8d5636307c7df8d",
-  "43a87e26309745bb",
   "78c3abd01215750a",
   "b93672139563beb1",
   "e8058c5416a3874a",
@@ -1508,7 +1480,35 @@
   "73285db51adf9733",
   "e540e1c7fd4b03e8",
   "5b74d875cadcae58",
-  "d471f72aab95b74e"
+  "d471f72aab95b74e",
+  "58a58bb21d8d1c26",
+  "84269036cb455d42",
+  "882dee30658b0bd0",
+  "efd25083d14fd417",
+  "d5b58ebeeaaad7c1",
+  "3fc7453b06468750",
+  "6ca902e10fdf0ed2",
+  "0f75fe362590c5c0",
+  "d43f08c029807c1c",
+  "84baf21933e8a239",
+  "76dff6c2758d1b52",
+  "e72094197eb546d0",
+  "34d22f4837108361",
+  "25c3a52c32621b7e",
+  "c615996571320001",
+  "fe68270ce7cae7e2",
+  "15e0a6032d5b9b2e",
+  "6119a74b6752458e",
+  "263557ea433eec37",
+  "ae4fed30c8e896bf",
+  "aecc2a7cd9a4df8e",
+  "afac404062d2e23d",
+  "1a056ba52e407cdf",
+  "7558c67e596bc5d7",
+  "a04cb6405b900ab5",
+  "8b8f156dfc029674",
+  "bf529a8ec323f2c8",
+  "4b51951fac74ff13"
  ],
  "pending": {
   "SHEL.L": {
@@ -1584,13 +1584,15 @@
    "created": "2026-12-18T23:18:40.997759+00:00"
   },
   "NVDA": {
-   "w": 2.4,
-   "ws": 0.48,
+   "w": 3.6,
+   "ws": 0.96,
    "titles": [
     "Wall Street stocks rally rolls on",
     "What Arista Networks (ANET) Bulls Got Right Before A 76% Jump",
     "Anthropic market cap tops $2 trillion as stock soars to record high",
-    "Nvidia Can Pay a \u201c$50 Billion Fine,\u201d per Josh Brown. A Data Center Moratorium Is"
+    "Nvidia Can Pay a \u201c$50 Billion Fine,\u201d per Josh Brown. A Data Center Moratorium Is",
+    "Cathie Wood\u2019s Ark Invest Predicts Tesla Stock Will Soar 1,031% by 2031. Time to ",
+    "CoreWeave Soars 36% in a Week as AI Funding Fears Ease. Take Profits, or Buy Mor"
    ],
    "ref": 110.49258478504107,
    "created": "2026-12-18T23:18:40.997759+00:00"
@@ -1609,14 +1611,25 @@
    "created": "2026-12-18T23:18:40.997759+00:00"
   },
   "TSLA": {
-   "w": 1.2,
+   "w": 2.4,
    "ws": 0.0,
    "titles": [
     "Elon Musk sends final warning to Americans before holidays amid chilling China n",
-    "MarketBeat Week In Review - 12/14 - 12/18"
+    "MarketBeat Week In Review - 12/14 - 12/18",
+    "Cathie Wood\u2019s Ark Invest Predicts Tesla Stock Will Soar 1,031% by 2031. Time to ",
+    "Musk: Used Model S or X With AI4 Will \u201cUltimately Exceed Their Original Price.\u201d "
    ],
    "ref": 308.1419710341153,
    "created": "2026-12-19T18:36:22.849713+00:00"
+  },
+  "VOD.L": {
+   "w": 0.6,
+   "ws": -0.24,
+   "titles": [
+    "What Vodafone Group (LSE:VOD) Doubters Missed"
+   ],
+   "ref": 1.244499969482422,
+   "created": "2026-12-19T21:39:57.562393+00:00"
   }
  },
  "history": [
@@ -1802,6 +1815,11 @@
   ],
   [
    "2026-12-19T18:36:22.849713+00:00",
+   99.2658,
+   10.378
+  ],
+  [
+   "2026-12-19T21:39:57.562393+00:00",
    99.2658,
    10.378
   ]
