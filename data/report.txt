@@ -5,5 +5,5 @@
  Closed trades: 2  wins: 1  realised GBP-0.74
  Costs paid:    stamp duty + FX fees GBP0.18 + spread ~GBP0.17
  Benchmark (ISF.L buy-and-hold): +1.55%
- Since: 2026-11-24T17:27   snapshots: 39
+ Since: 2026-11-24T17:27   snapshots: 40
 ========================================================
