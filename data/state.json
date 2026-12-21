@@ -9,24 +9,6 @@
   }
  },
  "seen": [
-  "91a8b7c1968243ac",
-  "63faba14b35f345b",
-  "dc84fb8de40c7648",
-  "f176c00061141e3d",
-  "cc1f1a5e28546597",
-  "90fe3b246e8d8e92",
-  "4ee00f35332862aa",
-  "aa925a92d4a6d558",
-  "9027bab6fae320e8",
-  "46f844fc7fa28c62",
-  "16bcfd506899f5d3",
-  "7f55b82b8df24795",
-  "b6c2d93bf2e45794",
-  "3cc03249a2f90786",
-  "db67f5743ffee5e8",
-  "63e0a6c80e21c883",
-  "f8ddf780bba4cb09",
-  "bda57cecc26b69c7",
   "b8da46d5e265f0be",
   "1f028afcf164865c",
   "19897255bb77aa3e",
@@ -1508,7 +1490,25 @@
   "bd14b37b6d9a54e3",
   "3ab018c8aa87a9bc",
   "8c9c2049d9060710",
-  "42efe784172e3957"
+  "42efe784172e3957",
+  "51f1618f31b613a4",
+  "dec1d5352c3f1ee8",
+  "1da981c186d17774",
+  "f4a2314a7500786a",
+  "d0be6986bdb24275",
+  "f1c3e6b3fbfaa763",
+  "cd6bbf7091dedac3",
+  "5273bf4dc49d6a01",
+  "4fb74a362fc2ec4e",
+  "e1d5fdede6e5506e",
+  "6e69bf2d5dcf883c",
+  "0ea70636db753ebb",
+  "2b2b8a7590ecd510",
+  "05beb22822f44a40",
+  "9a4acdeb5ed8e7df",
+  "185065c3480a20b9",
+  "30976c01b3d49715",
+  "2c0771e28e143f1e"
  ],
  "pending": {
   "SHEL.L": {
@@ -1575,12 +1575,13 @@
    "created": "2026-12-18T19:55:19.695174+00:00"
   },
   "AAPL": {
-   "w": 1.7999999999999998,
-   "ws": 0.72,
+   "w": 2.4,
+   "ws": 0.48,
    "titles": [
     "US Equity Indexes Rise This Week as Santa Rally in Big Tech Defies Higher Treasu",
     "Apple's Newest iPhone Could Kick Off a Big Upgrade Cycle. Is the Stock a Buy Bef",
-    "MarketBeat Week In Review - 12/14 - 12/18"
+    "MarketBeat Week In Review - 12/14 - 12/18",
+    "Apple Has Given Micron an $8.5 Billion Opportunity. 3 Missing Details Matter for"
    ],
    "ref": 264.61838590050377,
    "created": "2026-12-18T23:18:40.997759+00:00"
@@ -1848,9 +1849,14 @@
    "2026-12-20T19:37:34.648960+00:00",
    99.2658,
    10.378
+  ],
+  [
+   "2026-12-21T01:36:38.499734+00:00",
+   99.2658,
+   10.378
   ]
  ],
- "day": "2026-12-20",
+ "day": "2026-12-21",
  "day_start_equity": 99.2658249717697,
  "bench": {
   "symbol": "ISF.L",
