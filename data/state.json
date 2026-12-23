@@ -9,56 +9,6 @@
   }
  },
  "seen": [
-  "d1fdd45a13f89ee2",
-  "d6e0ff4df7a41306",
-  "2e4c4657e6bfd3cf",
-  "881a5710e66b6d7d",
-  "3ff32043d9710c81",
-  "6ac269ca260ae8b8",
-  "ac390626db0570a8",
-  "00694d647214e5c1",
-  "05a7a17ada7ba06b",
-  "08542afc67e9e3bb",
-  "5c8ecdc41d084a9e",
-  "6c65b40d8c483d66",
-  "96e6a6e1571b2e7a",
-  "96e1f3c309cd1d57",
-  "9dc0deb3c1c6124e",
-  "cdc6eb8a4297b80e",
-  "54ba04cb29fc8d60",
-  "98975c22455e0a38",
-  "dc58304d8d38efa7",
-  "6bdf74c192115a62",
-  "9628f93ba6e55246",
-  "b2054b05452fe6aa",
-  "c1b431018b940da5",
-  "3fcd76ebef5e1201",
-  "90f552d27e034730",
-  "f5d8301cba0676b7",
-  "253e940fbb097770",
-  "4d3a82732063f130",
-  "1f81a75dc3bcdbaf",
-  "fbbadef28e344ce6",
-  "c3d0bb2ee135f58b",
-  "e389080ac9b6508c",
-  "1d6fbedd2e367dc3",
-  "5ee4b6ae087a5873",
-  "4b3ff5b25d80d8cd",
-  "82d0f06703504e48",
-  "98bdaf8e1ee11cc5",
-  "a001fb1d7eb581a8",
-  "d3ebf6d41fe0e8ef",
-  "7f15af6f17eb7939",
-  "b516214aae70e480",
-  "f4bfb50f9cc20155",
-  "5da85b3eca27f85c",
-  "269be378566b74a1",
-  "4ec58959e1a9ffe4",
-  "9ce755442ea43f9c",
-  "6d62b68b10c04ff0",
-  "8401a296e6263ce0",
-  "352b3b32b1220a61",
-  "5fd32e0716f80264",
   "efecd80aac061f62",
   "6c6435f083cc84e0",
   "c25a283d41557365",
@@ -1508,89 +1458,59 @@
   "576caad4e87f992a",
   "b71b44be6a5995aa",
   "7ecd2d88a9cebcbd",
-  "67383dd5893d1a4e"
+  "67383dd5893d1a4e",
+  "21977530a6763a95",
+  "1519692660783fa5",
+  "d34b731181228d1a",
+  "9349268a6a5a04fd",
+  "7e7cadd755a7c178",
+  "da04370c5797d658",
+  "978c40fd4e3feb00",
+  "edbd50494fcc89ff",
+  "02420619aec1c5cc",
+  "a26400d1e7b5748d",
+  "f5080a18219dcf0b",
+  "d20d4f4738ac15f9",
+  "ff0887fd3f0113e8",
+  "1aa7cb92671ed81c",
+  "aaaefe1946d0a30f",
+  "c23f227b506d84d6",
+  "cb7939ab78b7e759",
+  "26304f3d0ff2da7d",
+  "e9493e7be7ff460d",
+  "62ed8a7fd1052dcd",
+  "3b846126bdf0212c",
+  "a98a57562258b6a8",
+  "fb7c5860d41b42af",
+  "b4793fdef1517358",
+  "a6be5f8d776c2fa2",
+  "ebd9035f5fc73f4c",
+  "da0b2684f205fc1f",
+  "511176590faecfaa",
+  "eabe286f1b364cfb",
+  "ca04b887b8e8799b",
+  "01776eefa3905e15",
+  "bb19b77a789a960f",
+  "b89f045a9600224e",
+  "7bd8c0f8662a306a",
+  "bcd272fbb29a4c73",
+  "829226717126d915",
+  "23543a37b8735afc",
+  "5da584f371191508",
+  "4cea61aa20dd4800",
+  "b51ee09994c5967d",
+  "85e979afe261cdf2",
+  "8c9b4d19e1ca58d8",
+  "5fbc661c9a67d047",
+  "7eebf0ea2b149be5",
+  "681dfefd0334439d",
+  "85349ce503de13c0",
+  "17ca7d4a01eb9ba5",
+  "83f3965675a4e3a5",
+  "10e8c0a72d5fd4e3",
+  "3a3981be9258e587"
  ],
  "pending": {
-  "AAPL": {
-   "w": 4.2,
-   "ws": 0.72,
-   "titles": [
-    "MP Materials Jumps On China\u2019s Mineral Curbs, Then Fades",
-    "Apple (AAPL): iPhone, Wearables, and Mac Sales Beat Expectations Ahead of Major ",
-    "Why Apple Stock Beat Nvidia And Microsoft, And What Comes Next",
-    "KLA Corporation (KLAC) Fell Despite Reporting Strong Results",
-    "Your 2026 RMD Is Due Dec. 31 and Missing It Costs 25%. These 2 ETFs Are Where th",
-    "The Firm Behind American Funds Runs a $38 Billion Dividend ETF. It Has Beaten th",
-    "How Wall Street legend Carl Icahn lost most of his $26B fortune \u2014 and the disast"
-   ],
-   "ref": 269.41980835811887,
-   "created": "2026-12-22T11:55:21.721844+00:00"
-  },
-  "MSFT": {
-   "w": 4.2,
-   "ws": 0.96,
-   "titles": [
-    "CrowdStrike Jumped 6% After Doubling In A Year",
-    "Microsoft\u2019s (MSFT) Sharp Surge Validates the Scale of AI Investments",
-    "KLA Corporation (KLAC) Fell Despite Reporting Strong Results",
-    "MRVL Stock In Focus: Marvell Wins NIST Certification For Post-Quantum Security A",
-    "Apple (AAPL): iPhone, Wearables, and Mac Sales Beat Expectations Ahead of Major ",
-    "Stock Market Today, Dec. 22: Anthropic Falls Amid Tighter AI Chip Export Limits",
-    "The Firm Behind American Funds Runs a $38 Billion Dividend ETF. It Has Beaten th"
-   ],
-   "ref": 360.7345669608309,
-   "created": "2026-12-22T11:55:21.721844+00:00"
-  },
-  "NVDA": {
-   "w": 8.999999999999998,
-   "ws": 1.44,
-   "titles": [
-    "Stock Futures Mixed After Four-Day Rally \u2014 NVDA, ORCL, INTC, VKTX In Focus",
-    "The 1 Warren Buffett-Approved Investment to Buy Before 2027. (It Could Turn $1,0",
-    "MP Materials Jumps On China\u2019s Mineral Curbs, Then Fades",
-    "Stock Market Midday, Dec. 22: Nvidia Drops 4%, Marvell Plunges 9% as New China C",
-    "Why Paychex Stock Jumped After Earnings Today",
-    "Nebius Falls 7% Despite Landing a $778 Million AI Computing Deal With Israel as ",
-    "Wall Street weighs the fallout from new AI chip restrictions",
-    "Update: US Equity Indexes Fall as Semiconductor Manufacturers Slide After House ",
-    "Chipmakers Were Hit By Congress' AI Export Control Bills. Stocks Ended a Four-Da",
-    "Update: Wall Street Snaps 4-Day Rally Amid Looming Chip Export Curbs",
-    "Marvell (MRVL) Could Soar in 2027 as AI Giants Ramp Up Spending on Custom Chips",
-    "KLA Corp. (KLAC): Why This AI Chip Winner Could Keep Soaring in 2027 as Michael ",
-    "5 Non-Tech Stocks That Beat Nvidia Over the Last 5 Years",
-    "Strategy's Michael Saylor Opposes a Mandatory Post-Quantum Upgrade For Bitcoin. ",
-    "Lululemon vs. Nike: Which Beaten-Down Stock Is the Better Buy for 2027?"
-   ],
-   "ref": 104.71482259068634,
-   "created": "2026-12-22T11:55:21.721844+00:00"
-  },
-  "TSLA": {
-   "w": 3.6,
-   "ws": 0.24,
-   "titles": [
-    "Tesla: 3 wild events that defined an eventful 2026",
-    "MP Materials Jumps On China\u2019s Mineral Curbs, Then Fades",
-    "Tesla\u2019s EU Registrations Soar 141% In November, But Piper Sandler Cuts Q4 Delive",
-    "3 things pushing Alphabet higher, potential for a 2026 Santa Claus rally, Huang ",
-    "Could 2026 be the year for a Santa Claus Rally?",
-    "Illinois doctor, 44, decapitated after his Tesla on Autopilot didn\u2019t stop for a "
-   ],
-   "ref": 303.05675473511565,
-   "created": "2026-12-22T11:55:21.721844+00:00"
-  },
-  "META": {
-   "w": 3.0,
-   "ws": 0.72,
-   "titles": [
-    "Nvidia And Palantir Face Selling From ARK \u2013 But Cathie Wood Is Doubling Down On ",
-    "Meta (META) Draws New India Antitrust Probe Over Rival AI Assistants",
-    "Meta Stock Has Jumped 11% in 7 Trading Days as Regulators Target Its Big AI Bet.",
-    "Robinhood Soars [12%] in a Week as It Opens Trading to ChatGPT, Muse and Grok Bo",
-    "Could 2026 be the year for a Santa Claus Rally?"
-   ],
-   "ref": 567.8492810531715,
-   "created": "2026-12-22T11:55:21.721844+00:00"
-  },
   "AZN.L": {
    "w": 0.6,
    "ws": 0.24,
@@ -1609,6 +1529,34 @@
    ],
    "ref": 124.05360618034399,
    "created": "2026-12-22T23:34:52.650697+00:00"
+  },
+  "BP.L": {
+   "w": 0.6,
+   "ws": -0.24,
+   "titles": [
+    "BP shares are falling again! Should I buy on the dip?"
+   ],
+   "ref": 5.597999877929688,
+   "created": "2026-12-23T10:52:35.633924+00:00"
+  },
+  "AMZN": {
+   "w": 0.6,
+   "ws": -0.24,
+   "titles": [
+    "X Energy (XE) Stock Still Looks Expensive After Its 66% Slump"
+   ],
+   "ref": 214.3741691597162,
+   "created": "2026-12-23T10:52:35.633924+00:00"
+  },
+  "GOOGL": {
+   "w": 1.2,
+   "ws": 0.0,
+   "titles": [
+    "Waymo Faces Possible $2.5 Million California Fine Over Unaccompanied Minor Rider",
+    "Google, Meta, and Tesla are market leaders again, and Dan Niles says investors m"
+   ],
+   "ref": 228.3607144263595,
+   "created": "2026-12-23T10:52:35.633924+00:00"
   }
  },
  "history": [
@@ -1846,6 +1794,11 @@
    "2026-12-23T03:37:28.968574+00:00",
    99.6609,
    10.496
+  ],
+  [
+   "2026-12-23T10:52:35.633924+00:00",
+   99.8953,
+   10.566
   ]
  ],
  "day": "2026-12-23",
