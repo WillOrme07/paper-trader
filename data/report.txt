@@ -1,9 +1,9 @@
 ========================================================
- Paper account: start GBP100.00  now GBP100.02
- Profit/loss:   GBP+0.02  (+0.02%)
- Cash GBP64.52 | open positions: ISF.L
- Closed trades: 2  wins: 1  realised GBP-0.74
- Costs paid:    stamp duty + FX fees GBP0.18 + spread ~GBP0.17
- Benchmark (ISF.L buy-and-hold): +3.74%
- Since: 2026-11-24T17:27   snapshots: 50
+ Paper account: start GBP100.00  now GBP100.13
+ Profit/loss:   GBP+0.13  (+0.13%)
+ Cash GBP100.13 | open positions: none
+ Closed trades: 3  wins: 2  realised GBP+0.13
+ Costs paid:    stamp duty + FX fees GBP0.18 + spread ~GBP0.21
+ Benchmark (ISF.L buy-and-hold): +4.19%
+ Since: 2026-11-24T17:27   snapshots: 51
 ========================================================

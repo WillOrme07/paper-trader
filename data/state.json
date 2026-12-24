@@ -1,75 +1,7 @@
 {
- "cash": 64.51924153695525,
- "positions": {
-  "ISF.L": {
-   "qty": 3.3481,
-   "entry": 10.376365755615234,
-   "cost": 34.741110186375366,
-   "time": "2026-12-18T15:23:26.734110+00:00"
-  }
- },
+ "cash": 100.1341614013349,
+ "positions": {},
  "seen": [
-  "15b71acf44c685a2",
-  "a6b492fe8d54ecd4",
-  "299b70fb00692613",
-  "19e557a753bd1557",
-  "444719f4d9f3f79c",
-  "f33ee8f8d39c2179",
-  "7db9766ec2e9924c",
-  "eafea10def4d2b30",
-  "1afad991c002abf7",
-  "24ade89395f6e99a",
-  "0d48621ed852fd36",
-  "c34e0d200880bc10",
-  "0e2a3589fdfb1be1",
-  "c7ed1e6122e30c2c",
-  "c48e3279e4f254fa",
-  "9738a1c60271cc04",
-  "c0b61913d9159574",
-  "6dac1e86d2b81cb4",
-  "9631ef189918d404",
-  "d78b33d296aa0563",
-  "3b6a8d40c61fc163",
-  "ac8a1211c3516c6b",
-  "65611268f9ebfa12",
-  "b976393cbd946a21",
-  "b82861e0a8ea7d2f",
-  "cb99766e858c0383",
-  "047babd6b3b9f094",
-  "fcb8c863d48c2c2a",
-  "4af304c5faf7322a",
-  "c0e7a995753298f0",
-  "6bf72dce2473c5b5",
-  "10ec7468087dbee4",
-  "8454acd9688889be",
-  "9c667e9a3e31fc27",
-  "edd628530156fc9e",
-  "e66393d58c45639f",
-  "83f46012a5718e15",
-  "4cbf9491e1a578f7",
-  "a654c414e1e19762",
-  "6f3ed29b88272081",
-  "43f4fce73f467cd4",
-  "55e4909fee8a9e15",
-  "f92199be430eb57f",
-  "756a5271d3df8323",
-  "ef91cbcfeb7bffff",
-  "c9ea793e51a2844f",
-  "82e7471cd13d2f7a",
-  "8933b9b3a62f5ad1",
-  "0bbb44e6e42ba192",
-  "11f42c23d4a3750f",
-  "a0502b74be0c7146",
-  "4c947cdfc6ec992a",
-  "71521e549bcbce67",
-  "895dc14ac593c315",
-  "452cd29c590b901d",
-  "1f39100752c7e2e4",
-  "50bcaedd1e7a418c",
-  "fdff15d0a9dd55bb",
-  "fc7ae2501f652743",
-  "81e14c1085938ac5",
-  "86e143fbc5e7fc71",
   "707413f1a8498650",
   "6c24833bc077f882",
   "bcbb200e1aa07e65",
@@ -1508,41 +1440,73 @@
   "e84b5395d99b6608",
   "bcfac605e4c50f7a",
   "8b2244729f1cbc4a",
-  "d6b0004d969a1a41"
+  "d6b0004d969a1a41",
+  "0f95154e050e01ac",
+  "cf763e833207861c",
+  "546cc85f5a135aad",
+  "40af8c2bd40445ba",
+  "80cf8109640d7c44",
+  "3c2777f07fe32626",
+  "b49f94930af7830f",
+  "fe13058d6fe3dcb8",
+  "458be97110fa4d09",
+  "94aa21214b7f1cca",
+  "785cf99be37c970e",
+  "0186f6ff72172412",
+  "6fd525ca888ed765",
+  "c7002246f9d4bc35",
+  "4721d76a0133f398",
+  "91af1e2836e92306",
+  "1582ec1f15d7ed64",
+  "12c033e46665071e",
+  "17ece755b8eade66",
+  "39853f43a7acbb9c",
+  "ab8c4f5c6064eb32",
+  "b5ee8c0685ce0f2d",
+  "fec656ce468025de",
+  "0602978e0e60a030",
+  "4f2dfe383508cc70",
+  "243adf881237ace5",
+  "2886272d1a913639",
+  "665f1effd5036627",
+  "8d61a9a4cc6ff461",
+  "c79d8b7a46e72e16",
+  "b3dac36d8323ee01",
+  "50b259cd0a3e4173",
+  "4e84cdccb8f9dffa",
+  "40a6eed7127d2e44",
+  "995682f9a96e4319",
+  "8e251bc1f8e2fc31",
+  "f78fc7c6333a17bd",
+  "04048af5be03a2ed",
+  "e9f274242952a10e",
+  "9a1fcee2cc4cffed",
+  "76e8b5960fa6d39f",
+  "ec76ad0a767d6327",
+  "87e2febc002ecf03",
+  "a04ba21eb18e6619",
+  "7a5ee74340e8b10e",
+  "85ecd6a4a21dd45e",
+  "6124bf12f3faad4b",
+  "d66f1c5e8de7462e",
+  "dd1193fc5f46e970",
+  "84d46e0784d81bc5",
+  "aae62a6e6c5eda29",
+  "0cc84ee7ed53e2a8",
+  "b92084c513737305",
+  "02c4819a558b4379",
+  "74338ca009d1fba5",
+  "0ea3fb93bd2c4b3d",
+  "ab62bd0e6a212219",
+  "8035bac8c65570ab",
+  "0faa1dd7f06b5278",
+  "f473c98eca70542a",
+  "676c393a39baecb0"
  ],
  "pending": {
-  "BP.L": {
-   "w": 0.6,
-   "ws": -0.24,
-   "titles": [
-    "BP shares are falling again! Should I buy on the dip?"
-   ],
-   "ref": 5.597999877929688,
-   "created": "2026-12-23T10:52:35.633924+00:00"
-  },
-  "AMZN": {
-   "w": 0.6,
-   "ws": -0.24,
-   "titles": [
-    "X Energy (XE) Stock Still Looks Expensive After Its 66% Slump"
-   ],
-   "ref": 214.3741691597162,
-   "created": "2026-12-23T10:52:35.633924+00:00"
-  },
-  "GOOGL": {
-   "w": 1.7999999999999998,
-   "ws": 0.24,
-   "titles": [
-    "Waymo Faces Possible $2.5 Million California Fine Over Unaccompanied Minor Rider",
-    "Google, Meta, and Tesla are market leaders again, and Dan Niles says investors m",
-    "Alphabet Stock Is Back Near GF Value After a 10.5% Four-Day Rally"
-   ],
-   "ref": 228.3607144263595,
-   "created": "2026-12-23T10:52:35.633924+00:00"
-  },
   "TSLA": {
-   "w": 4.2,
-   "ws": 1.2,
+   "w": 4.8,
+   "ws": 1.44,
    "titles": [
     "\u2018Tesla Went From Zero to 2M Cars/Year,\u2019 Says Elon Musk. TSLA Has Jumped 12% in a",
     "Tesla Bulls Spread \u201cthe Myth\u201d That Robotaxis Beat Uber on Cost, per Gary Black. ",
@@ -1550,17 +1514,19 @@
     "\u2018The Landlord of the AI Buildout,\u2019 Says Dan Ives of SpaceX. SPCX Has Surged 20% ",
     "Musk: Tesla\u2019s First Customer Cybercab \u201cDelivered Itself, Naturally.\u201d Now Tesla H",
     "Elon Musk\u2019s Tesla delivers first Cybercab to private customer, hitting major mil",
-    "Tesla, Boeing, and 3 Under-the-Radar Stocks Set to Soar in 2027"
+    "Tesla, Boeing, and 3 Under-the-Radar Stocks Set to Soar in 2027",
+    "Elon Musk May be Pulling the Plug on Tesla\u2019s Cybertruck, but Prices of Used Mode"
    ],
    "ref": 308.1319935032913,
    "created": "2026-12-23T17:41:58.097904+00:00"
   },
   "META": {
-   "w": 1.2,
-   "ws": 0.48,
+   "w": 1.7999999999999998,
+   "ws": 0.24,
    "titles": [
     "Meta\u2019s Muse Is \u201cRate Limited Literally on Cost to Serve.\u201d Cheaper Chips Would Sp",
-    "Arista Networks Soars 19% in a Week on Jabil\u2019s AI Outlook and Nvidia\u2019s Rebound. "
+    "Arista Networks Soars 19% in a Week on Jabil\u2019s AI Outlook and Nvidia\u2019s Rebound. ",
+    "Meta Stock: What the EU's TikTok Addictive-Design Fine Means for Meta Platforms"
    ],
    "ref": 573.7785363776127,
    "created": "2026-12-23T17:41:58.097904+00:00"
@@ -1593,11 +1559,14 @@
    "created": "2026-12-23T22:15:38.125380+00:00"
   },
   "NVDA": {
-   "w": 1.2,
-   "ws": 0.48,
+   "w": 3.0,
+   "ws": 0.24,
    "titles": [
     "Dell Technologies (DELL) is Crushing Wall Street With a 186% YTD Rally",
-    "Uniserve Communications Gets TSXV Approval for CA$4 Million Loan From 369 Termin"
+    "Uniserve Communications Gets TSXV Approval for CA$4 Million Loan From 369 Termin",
+    "Could Nvidia Stock Really Fall to $62 a Share?",
+    "Nvidia Could Be The Mag 9's Best-Performing Stock In H1 2027 \u2014 Gene Munster Sees",
+    "Nvidia stumbled in China; now Intel wants its spot"
    ],
    "ref": 110.59743548276168,
    "created": "2026-12-23T22:15:38.125380+00:00"
@@ -1853,14 +1822,19 @@
    "2026-12-23T22:15:38.125380+00:00",
    100.0158,
    10.602
+  ],
+  [
+   "2026-12-24T09:28:32.518540+00:00",
+   100.1342,
+   10.648
   ]
  ],
- "day": "2026-12-23",
- "day_start_equity": 99.66089831954802,
+ "day": "2026-12-24",
+ "day_start_equity": 100.1698119717697,
  "bench": {
   "symbol": "ISF.L",
   "start": 10.22
  },
  "fees": 0.1763920158,
- "spread_cost": 0.1746990394078369
+ "spread_cost": 0.21034960984265136
 }
