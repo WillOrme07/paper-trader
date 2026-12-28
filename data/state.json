@@ -1,59 +1,14 @@
 {
- "cash": 100.1341614013349,
- "positions": {},
+ "cash": 65.09428852248337,
+ "positions": {
+  "AAPL": {
+   "qty": 0.1286,
+   "entry": 272.0636997757759,
+   "cost": 35.039872878851526,
+   "time": "2026-12-28T10:27:56.789581+00:00"
+  }
+ },
  "seen": [
-  "77af893360765caa",
-  "40ec04bc4d24642c",
-  "1c4a47faa481bf12",
-  "5230db4ede07a0f1",
-  "919b78a84f60871f",
-  "4164fad87411b862",
-  "86c1c0e573232eba",
-  "8ef440024fe53a0d",
-  "2b3f3a71e90a04c2",
-  "cb0499e5216ea02d",
-  "8f55de59325bf326",
-  "d28ed1fdba3dae2e",
-  "917881394712e302",
-  "ea8928c12ebf234c",
-  "11a18d85bef96f57",
-  "fc63dae185821148",
-  "ea4b2ddb25709cac",
-  "f6a5fa2ea7f7a2d6",
-  "3c842312342e943e",
-  "f06f02a2b3b29607",
-  "a7440920c2598171",
-  "bff172228a014847",
-  "4a604652162b5256",
-  "2f6ed4002b486e8e",
-  "e66067e4439e82da",
-  "471fd5ecdb0c62b2",
-  "41af82c9999448f9",
-  "6bff03b76e188672",
-  "9f16d5345a17cd3d",
-  "7c8a7679cc3e3bf0",
-  "3f99a272a700aa33",
-  "1c294ed738c9a48f",
-  "8db095f887155856",
-  "9b00e63c4d244e98",
-  "bbf5ed1f35ed9247",
-  "11cb68b7dbe0725e",
-  "28befc1e2709b0fe",
-  "2822628aecd99fd1",
-  "83825da9b2992def",
-  "97fa2be4f48a7a86",
-  "d6406d471a0e4322",
-  "cb7ba500b9515f16",
-  "b30f07d15fb72ed6",
-  "250ff5dbad2f6177",
-  "64488f0f8a812b37",
-  "4f51c666d145a562",
-  "ffb8eca227ce16f4",
-  "db798811324b82ec",
-  "8d3d42ce1e5850f6",
-  "e1ca3e9a1f31ef68",
-  "186a7a8cff1f643d",
-  "ffe30273f6757d0c",
   "ecd7ed36a6fdb4b0",
   "c4b7cd118fb96abd",
   "a37fec7fbe381f15",
@@ -1501,7 +1456,59 @@
   "85d52b7983ce4843",
   "9a86e8940ed375dd",
   "605605018af772cd",
-  "c29feb301e58ae65"
+  "c29feb301e58ae65",
+  "acbf3abb37523fd1",
+  "c8d7223989fe4670",
+  "e67d10d3901d6175",
+  "880e63d6aad51fab",
+  "edb16dcdb439fc6e",
+  "4cfa03b7177982e7",
+  "7e42433154717b68",
+  "4c278f79af6189fe",
+  "4744717a9fd5d9c3",
+  "d530940f506874fd",
+  "9a551ee0025bb58c",
+  "8c25b9792b7bdfb1",
+  "0e9ebaad2fcf22d4",
+  "55acde0397e243c8",
+  "933b2067be16ba57",
+  "15f093e8ccd838ad",
+  "46f75a3198297a0c",
+  "53fb173fe322c9b8",
+  "57e596a0ab0e7c74",
+  "29dfa3152f13a839",
+  "49b2f3f94747e34e",
+  "2aceca8116c7ccb6",
+  "f66714957e1b262a",
+  "4dd0722c2fbc3982",
+  "24e1be293f3f364c",
+  "d13b2019b8f2e665",
+  "adca6cd6c5f5fca9",
+  "76119a026ae5efa1",
+  "c0150ec9ff148cd3",
+  "77cb5d6c252cea89",
+  "887f474890cb3ac8",
+  "7ef5c6a786ccd583",
+  "1edff547fcf195ed",
+  "35c87d48461f5f0f",
+  "c1b906463c3b8086",
+  "3e14388b3251801e",
+  "058f1b881e9a7749",
+  "f36248a5bd2e420e",
+  "37fb0b4705341d32",
+  "c2a78edfe9a91aa0",
+  "da96f11d6bbfa03b",
+  "44cfbcb5dbed9772",
+  "f575a603bff562b0",
+  "f57d6a1072e0a7df",
+  "dd9ff3cde94e42c5",
+  "102d62d84b64ae2f",
+  "901374bd01a4d44c",
+  "ebf512860056425c",
+  "b94371806034f22d",
+  "64158079becc63f6",
+  "bb05c5d4ba255d65",
+  "56a6a5652457ff3f"
  ],
  "pending": {
   "MSFT": {
@@ -1518,27 +1525,30 @@
    "created": "2026-12-25T15:46:35.700338+00:00"
   },
   "TSLA": {
-   "w": 2.4,
-   "ws": 0.96,
+   "w": 3.0,
+   "ws": 1.2,
    "titles": [
     "$10,000 In A Savings Account Earned Just $37 In 2026. It Still Beat Bitcoin, Gol",
     "\u2018Tesla FSD Is Mindblowing,\u2019 Says Elon Musk, Who Also Floated 200 MPGe for Cyberc",
     "GM Is About to Beat Tesla Stock Two Years in a Row for the First Time Since Its ",
-    "The Calculator Company Is Beating Every Magnificent Seven Stock in 2026"
+    "The Calculator Company Is Beating Every Magnificent Seven Stock in 2026",
+    "Cathie Wood trims top bet after $1.1 billion Musk surge"
    ],
    "ref": 306.5593500045758,
    "created": "2026-12-25T15:46:35.700338+00:00"
   },
   "NVDA": {
-   "w": 3.6,
-   "ws": 0.48,
+   "w": 4.8,
+   "ws": 1.2,
    "titles": [
     "Selling AI Servers Beat Owning Nvidia in 2026: HPE, Dell and Cisco Crushed Nvidi",
     "Strategist Warns the S&P 500 Could Fall 15% Back to Its March Lows",
     "The Calculator Company Is Beating Every Magnificent Seven Stock in 2026",
     "Nvidia Takes On Its Own Customers as Stock Plunges 41% From Peak",
     "41% of S&P 500 Stocks Couldn\u2019t Beat Treasury Bills This Year",
-    "Prediction: These 2 Biotech Stocks Will Deliver Market-Beating Returns Over the "
+    "Prediction: These 2 Biotech Stocks Will Deliver Market-Beating Returns Over the ",
+    "Apple Beats Nvidia In AI\u2019s Biggest Year \u2014 Dan Niles Says AI Stocks Could Hit A \u2018",
+    "USAR, MP, UUUU Stocks Jump Overnight After Trump\u2019s China Chip Move: Retail Trade"
    ],
    "ref": 110.11870771062516,
    "created": "2026-12-25T20:55:21.717132+00:00"
@@ -1550,15 +1560,6 @@
     "Rolls-Royce shares look set to soar again in 2027. But is the price tag worth th"
    ],
    "ref": 15.0,
-   "created": "2026-12-26T18:39:09.010635+00:00"
-  },
-  "AAPL": {
-   "w": 0.6,
-   "ws": 0.24,
-   "titles": [
-    "The Calculator Company Is Beating Every Magnificent Seven Stock in 2026"
-   ],
-   "ref": 270.0213400233548,
    "created": "2026-12-26T18:39:09.010635+00:00"
   },
   "AMZN": {
@@ -1615,6 +1616,15 @@
    ],
    "ref": 0.9463999938964843,
    "created": "2026-12-27T23:05:23.402957+00:00"
+  },
+  "BARC.L": {
+   "w": 0.6,
+   "ws": 0.24,
+   "titles": [
+    "3 reasons why Barclays shares could rise 39.7% and beat the FTSE 100 in 2027"
+   ],
+   "ref": 4.0975,
+   "created": "2026-12-28T10:27:56.789581+00:00"
   }
  },
  "history": [
@@ -1912,14 +1922,19 @@
    "2026-12-27T23:05:23.402957+00:00",
    100.1342,
    10.63
+  ],
+  [
+   "2026-12-28T10:27:56.789581+00:00",
+   99.977,
+   10.63
   ]
  ],
- "day": "2026-12-27",
+ "day": "2026-12-28",
  "day_start_equity": 100.1341614013349,
  "bench": {
   "symbol": "ISF.L",
   "start": 10.22
  },
- "fees": 0.1763920158,
- "spread_cost": 0.21034960984265136
+ "fees": 0.22887310348674716,
+ "spread_cost": 0.31499784052410135
 }
