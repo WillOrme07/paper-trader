@@ -6,3 +6,4 @@ time,action,symbol,qty,price_gbp,cash_after,pnl_gbp,reason
 2026-12-18 15:23,BUY,ISF.L,3.3481,10.3764,64.52,,"[regular] news +0.80: Market Open: Synectics Beats EBITDA Forecast, Yellow Cake Sprott Talks (fees GBP0.00)"
 2026-12-24 09:28,SELL,ISF.L,3.3481,10.6374,100.13,0.87,held 6 days
 2026-12-28 10:27,BUY,AAPL,0.1286,272.0637,65.09,,[extended] news +0.60: The Calculator Company Is Beating Every Magnificent Seven Stock in 2026 (fees GBP0.05)
+2026-12-31 22:17,BUY,META,0.0624,555.3824,30.39,,[extended] news +0.67: Bad Timing for Meta: Its AI Chief Says AI Will Beat Humans “at Building Business (fees GBP0.05)
