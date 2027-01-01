@@ -15,46 +15,6 @@
   }
  },
  "seen": [
-  "0e9ebaad2fcf22d4",
-  "55acde0397e243c8",
-  "933b2067be16ba57",
-  "15f093e8ccd838ad",
-  "46f75a3198297a0c",
-  "53fb173fe322c9b8",
-  "57e596a0ab0e7c74",
-  "29dfa3152f13a839",
-  "49b2f3f94747e34e",
-  "2aceca8116c7ccb6",
-  "f66714957e1b262a",
-  "4dd0722c2fbc3982",
-  "24e1be293f3f364c",
-  "d13b2019b8f2e665",
-  "adca6cd6c5f5fca9",
-  "76119a026ae5efa1",
-  "c0150ec9ff148cd3",
-  "77cb5d6c252cea89",
-  "887f474890cb3ac8",
-  "7ef5c6a786ccd583",
-  "1edff547fcf195ed",
-  "35c87d48461f5f0f",
-  "c1b906463c3b8086",
-  "3e14388b3251801e",
-  "058f1b881e9a7749",
-  "f36248a5bd2e420e",
-  "37fb0b4705341d32",
-  "c2a78edfe9a91aa0",
-  "da96f11d6bbfa03b",
-  "44cfbcb5dbed9772",
-  "f575a603bff562b0",
-  "f57d6a1072e0a7df",
-  "dd9ff3cde94e42c5",
-  "102d62d84b64ae2f",
-  "901374bd01a4d44c",
-  "ebf512860056425c",
-  "b94371806034f22d",
-  "64158079becc63f6",
-  "bb05c5d4ba255d65",
-  "56a6a5652457ff3f",
   "55a7e2f1e9d601f3",
   "09d280bcf1e577c9",
   "e7ad12b23fa5a855",
@@ -1514,7 +1474,47 @@
   "e4238d6c02d70e27",
   "3809038f1b33a3da",
   "5ed8af4058c8f0c1",
-  "d70034d23ad6b187"
+  "d70034d23ad6b187",
+  "499b05f9b6168bab",
+  "672c7338ca109520",
+  "9c0c3b593514e644",
+  "26139ba14d303212",
+  "090e186d50756e7c",
+  "32e86652920c5513",
+  "0529a49b282e00e6",
+  "4ab6f29c8c3737ee",
+  "c6d81b505fd64014",
+  "83efef0e7f70f9af",
+  "8d04f5900a09eb23",
+  "aa2ce47a330bb88b",
+  "905bc7c376d75d1c",
+  "119d9e966e1e1a10",
+  "45daefa77b3b39ff",
+  "944ad59405837f1e",
+  "b1b85527aab331c1",
+  "f8e915c2213970b8",
+  "7a27227cc7139c7b",
+  "c45e196f55afedfe",
+  "fef1bb01ffbde43f",
+  "e7e7136fe444cf8d",
+  "9fce09de5da8527f",
+  "8b464ccdce2a7913",
+  "70c11829946ec867",
+  "12cc53f513cd9769",
+  "3bafe9ded1cfd157",
+  "f712aa89445d8100",
+  "bbd68be938fe5644",
+  "a3691146c7e04405",
+  "48da41fe2f05db2b",
+  "72d70ec9472f9056",
+  "3d0c4bee2b17093b",
+  "d2d5588d4b53217f",
+  "9a3981147881a404",
+  "dd8133a14bd7d75a",
+  "2323cb561be21906",
+  "e134e299b61c4bd2",
+  "edea844810a7ae6e",
+  "16a0071c183da0f0"
  ],
  "pending": {
   "LLOY.L": {
@@ -1560,14 +1560,42 @@
    "created": "2027-01-01T18:29:55.980464+00:00"
   },
   "META": {
-   "w": 1.2,
-   "ws": 0.0,
+   "w": 1.7999999999999998,
+   "ws": -0.24,
    "titles": [
     "Amazon Was the Only Hyperscaler Stock to Beat the Nasdaq-100 in 2026",
-    "Living On AOM? One Fall Took $200,000 Off $1M"
+    "Living On AOM? One Fall Took $200,000 Off $1M",
+    "What Could Meta Platforms (META) Discovery In California Scam Ad Lawsuit Reveal?"
    ],
    "ref": 554.0234657156188,
    "created": "2027-01-01T18:29:55.980464+00:00"
+  },
+  "TSLA": {
+   "w": 0.6,
+   "ws": -0.24,
+   "titles": [
+    "Tesla faces a looming test that could redefine its future"
+   ],
+   "ref": 307.3281559821712,
+   "created": "2027-01-01T23:59:48.448556+00:00"
+  },
+  "GOOGL": {
+   "w": 0.6,
+   "ws": 0.24,
+   "titles": [
+    "The Dow Kicked Out Exxon in 2020 and Verizon in 2026. Both Beat Their Replacemen"
+   ],
+   "ref": 221.27469464722495,
+   "created": "2027-01-01T23:59:48.448556+00:00"
+  },
+  "XOM": {
+   "w": 0.6,
+   "ws": 0.24,
+   "titles": [
+    "The Dow Kicked Out Exxon in 2020 and Verizon in 2026. Both Beat Their Replacemen"
+   ],
+   "ref": 129.27345534486193,
+   "created": "2027-01-01T23:59:48.448556+00:00"
   }
  },
  "history": [
@@ -1934,6 +1962,11 @@
   [
    "2027-01-01T18:29:55.980464+00:00",
    99.1725,
+   10.652
+  ],
+  [
+   "2027-01-01T23:59:48.448556+00:00",
+   99.1176,
    10.652
   ]
  ],

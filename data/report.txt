@@ -1,9 +1,9 @@
 ========================================================
- Paper account: start GBP100.00  now GBP99.17
- Profit/loss:   GBP-0.83  (-0.83%)
+ Paper account: start GBP100.00  now GBP99.12
+ Profit/loss:   GBP-0.88  (-0.88%)
  Cash GBP30.39 | open positions: AAPL, META
  Closed trades: 3  wins: 2  realised GBP+0.13
  Costs paid:    stamp duty + FX fees GBP0.28 + spread ~GBP0.42
  Benchmark (ISF.L buy-and-hold): +4.23%
- Since: 2026-11-24T17:27   snapshots: 73
+ Since: 2026-11-24T17:27   snapshots: 74
 ========================================================
