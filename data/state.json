@@ -15,69 +15,6 @@
   }
  },
  "seen": [
-  "c1913fbdcae656eb",
-  "0c911f0da4bc152e",
-  "d06f7f82c746caa9",
-  "cd94b7fadbdd355e",
-  "a3edfee467796b54",
-  "de96c6a4f183791d",
-  "f99ebfa7944ff366",
-  "e9a448be40d27732",
-  "244161a67a38e21e",
-  "da8208a55d8d7565",
-  "dfc58e8ddf79f7c2",
-  "746e115a9e6e14dd",
-  "915b5719de54d3cd",
-  "119ff82c69445ab0",
-  "264ac2a587e79a9a",
-  "1d20b3527a2be113",
-  "f15781ac96a865c3",
-  "9d71b0e2406ee8a6",
-  "d936798e075b24bf",
-  "60a816eb7c0e2b6c",
-  "ec3cdd36994fc349",
-  "16158d5f58877b38",
-  "767de4e7a4e21192",
-  "ac6bf9aed4e4691d",
-  "714177058f813bfe",
-  "19673dea3ba911d0",
-  "bad24282dd87a050",
-  "2fb03dde6a2fdfb8",
-  "9dfaabedf87ac183",
-  "f9ab1aca7bd3611a",
-  "13a4e4f8f6e85028",
-  "c1755d3de4bece61",
-  "c10e85c1864f507e",
-  "515bf5b0a8f05067",
-  "a2fc01c4f7f7d7dc",
-  "5da754ba65ff52d5",
-  "c215c66d7b821f2c",
-  "95ba5011b780e30c",
-  "91892f07375fc525",
-  "8576df9d9a3f3cc5",
-  "5aed6f4c7863f922",
-  "0c4befb426700d7c",
-  "99a9f79cfcb692ed",
-  "f2561217fa2d8371",
-  "4388a6b34335d26d",
-  "f096b4aae4a08216",
-  "ad9ad6ba5deebf7d",
-  "c5f77cb2986c7207",
-  "de26385daebb74a4",
-  "1909528785720a0e",
-  "4ba1d272d65c4a71",
-  "d75d801db56917f9",
-  "a985073467eca9be",
-  "a5973e9dbb8cc087",
-  "3c07819954c25a56",
-  "07232a5a21918e81",
-  "6d8cfd8dc034649b",
-  "cfdcc0be5f79ecf3",
-  "4736a958cafb60e0",
-  "1cdcd897fb2c33ce",
-  "2c9e037753f8b8a0",
-  "570a844b5da5bc22",
-  "118132d1fe9ae86b",
   "ed5c769126d0e097",
   "9c22e3d3e520d937",
   "92bc4987289f36a0",
@@ -1514,18 +1451,72 @@
   "20aeaa63130ae21a",
   "083d220a087035fc",
   "b0e5712c06d24914",
-  "a3147a04874acb0a"
+  "a3147a04874acb0a",
+  "7a5955a61682d049",
+  "c9bb5f4cee63c71b",
+  "946b244ad58350e3",
+  "9727e79abd26a3d0",
+  "a3c6bc7bb7885268",
+  "a5915e0ed3557b7b",
+  "ff1715d109b13c5d",
+  "fb8970595f1371a7",
+  "a86dd28b57bc45b3",
+  "9425dbf8b4eb0f94",
+  "222c9d141941b61e",
+  "904a4dc82d3067ce",
+  "74cd62d4fa0400b2",
+  "ab94e0bc226360a5",
+  "a51d29ee19ad2b60",
+  "fbd845ed437ea7cb",
+  "a85b7b29d5d685d0",
+  "26e04a184557ccca",
+  "54c73ccd36f893c8",
+  "82a95cc254fe0a57",
+  "3f734fc7bcdb99c6",
+  "d3b55abcdb5da2be",
+  "c573d753c5807579",
+  "b3a924ef851dde0f",
+  "dcf6043ac23e6bc3",
+  "ff4c711ba91de4b0",
+  "39df85f0462d553b",
+  "3c54758568ed2129",
+  "2cec4f6665ffd3a8",
+  "eb4dc08cd2153d29",
+  "e8266cfab6333db1",
+  "ad99ad7acb2f1692",
+  "b9326274ae76c588",
+  "7b0e7f0217309d06",
+  "fb45b900e9dfd7d7",
+  "f53f6d46b279b2a4",
+  "245afac5de693161",
+  "71616608fd237bc7",
+  "5361bbff98368f97",
+  "1ba71a50dd4590b5",
+  "b7982b1a8f67c3d0",
+  "f540846af5dc8f07",
+  "f147b5f134d13c85",
+  "4c4fb919e24db592",
+  "48c2e71d3d6eb1bc",
+  "7674327bfd2eebf7",
+  "eab963ce6aba78b5",
+  "ad6cf39394caabff",
+  "9c13065ccc5f1a79",
+  "af8e5c604f97038a",
+  "a0ff0d382f213278",
+  "9db773590ae5401b",
+  "3035029fa47a9b1b",
+  "d238bd15a53838f5",
+  "46483b17ce1b0d59",
+  "1b1deaf1708cebf8",
+  "980e1a24afe54de6",
+  "8d3aa300896349d3",
+  "d42970e8827d6a10",
+  "aea444ebe86c583e",
+  "84a444a18bb6619f",
+  "95da44e6a6bca2df",
+  "66b64302d9346105"
  ],
  "pending": {
-  "BATS.L": {
-   "w": 0.6,
-   "ws": -0.24,
-   "titles": [
-    "Is British American Tobacco (LSE:BATS) Undervalued Following Its Zacks Rank Down"
-   ],
-   "ref": 45.54,
-   "created": "2026-12-31T08:38:12.255028+00:00"
-  },
   "ISF.L": {
    "w": 0.6,
    "ws": -0.24,
@@ -1554,22 +1545,27 @@
    "created": "2026-12-31T16:45:06.752341+00:00"
   },
   "NVDA": {
-   "w": 1.2,
+   "w": 3.6,
    "ws": -0.48,
    "titles": [
     "Your 'Safe' NRG Stock Now Falls With Nvidia",
-    "Markets wrap up trading year, restaurant bankruptcies surge in 2026"
+    "Markets wrap up trading year, restaurant bankruptcies surge in 2026",
+    "President Trump's Portfolio Sells Broadcom Stock and Buys an AI Stock That Could",
+    "Most U.S. Stocks Have Lost to Treasury Bills Since 1926. Here's Whether I Think ",
+    "Broadcom, Marvell or Google? Michael Burry Picks a Winner on Nvidia\u2019s Fall",
+    "Stock Market Today, Dec. 31: Nvidia Ends 2026 Down Amid AI Chip Probe Fallout"
    ],
    "ref": 106.52225147223038,
    "created": "2026-12-31T16:45:06.752341+00:00"
   },
   "AMZN": {
-   "w": 1.7999999999999998,
-   "ws": 0.24,
+   "w": 2.4,
+   "ws": 0.48,
    "titles": [
     "Markets wrap up trading year, restaurant bankruptcies surge in 2026",
     "eBay Stock Could Fall Further If The Market Turns",
-    "Big Tech\u2019s $1.2 Trillion Spending Bill for 2027 Beats the Rest of the S&P 500 Pu"
+    "Big Tech\u2019s $1.2 Trillion Spending Bill for 2027 Beats the Rest of the S&P 500 Pu",
+    "Amazon Is the Only Hyperscaler Beating the Nasdaq-100 in 2026. Here\u2019s Why."
    ],
    "ref": 211.45899105495153,
    "created": "2026-12-31T16:45:06.752341+00:00"
@@ -1604,15 +1600,43 @@
    "created": "2026-12-31T22:17:08.628551+00:00"
   },
   "GOOGL": {
-   "w": 1.7999999999999998,
-   "ws": 0.48,
+   "w": 2.4,
+   "ws": 0.24,
    "titles": [
     "Big Tech\u2019s $1.2 Trillion Spending Bill for 2027 Beats the Rest of the S&P 500 Pu",
     "Berkshire Is Beating the S&P 500 by 23 Points Since September",
-    "Sector Update: Tech Stocks Fall Thursday Afternoon"
+    "Sector Update: Tech Stocks Fall Thursday Afternoon",
+    "Broadcom, Marvell or Google? Michael Burry Picks a Winner on Nvidia\u2019s Fall"
    ],
    "ref": 221.62135371603878,
    "created": "2026-12-31T22:17:08.628551+00:00"
+  },
+  "LLOY.L": {
+   "w": 0.6,
+   "ws": 0.24,
+   "titles": [
+    "Lloyds shares: could a Bank of England interest rate rise send the share price s"
+   ],
+   "ref": 0.9463999938964843,
+   "created": "2027-01-01T10:36:16.708121+00:00"
+  },
+  "MSFT": {
+   "w": 0.6,
+   "ws": 0.24,
+   "titles": [
+    "Amazon Is the Only Hyperscaler Beating the Nasdaq-100 in 2026. Here\u2019s Why."
+   ],
+   "ref": 360.38850061840316,
+   "created": "2027-01-01T10:36:16.708121+00:00"
+  },
+  "JPM": {
+   "w": 0.6,
+   "ws": -0.24,
+   "titles": [
+    "SoFi Stock Has Fallen 50% Despite Adding Millions of New Members and Jim Cramer "
+   ],
+   "ref": 240.7845176344192,
+   "created": "2027-01-01T10:36:16.708121+00:00"
   }
  },
  "history": [
@@ -1970,10 +1994,15 @@
    "2026-12-31T22:17:08.628551+00:00",
    99.0921,
    10.652
+  ],
+  [
+   "2027-01-01T10:36:16.708121+00:00",
+   99.1725,
+   10.652
   ]
  ],
- "day": "2026-12-31",
- "day_start_equity": 99.54918544901022,
+ "day": "2027-01-01",
+ "day_start_equity": 99.17246280702864,
  "bench": {
   "symbol": "ISF.L",
   "start": 10.22
